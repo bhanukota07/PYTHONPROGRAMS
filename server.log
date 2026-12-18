@@ -1,0 +1,7 @@
+INFO Server started
+WARNING Disk usage at 85%
+FAILED LOGIN user=admin ip=10.0.0.5
+FAILED LOGIN user=admin ip=10.0.0.5
+FAILED LOGIN user=root ip=10.0.0.5
+ERROR Database timeout
+INFO Backup complete
